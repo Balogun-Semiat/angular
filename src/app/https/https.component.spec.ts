@@ -1,0 +1,23 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { HttpsComponent } from './https.component';
+
+describe('HttpsComponent', () => {
+  let component: HttpsComponent;
+  let fixture: ComponentFixture<HttpsComponent>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [HttpsComponent]
+    })
+    .compileComponents();
+
+    fixture = TestBed.createComponent(HttpsComponent);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

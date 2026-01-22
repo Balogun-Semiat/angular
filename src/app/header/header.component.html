@@ -1,0 +1,55 @@
+<header class="bg-white shadow-md">
+    <div class="flex justify-between items-center py-2 px-5 border-b-2 border-gray-200">
+        <div class="flex items-center">
+            <!-- Logo -->
+            <img src="https://www.emprenderconactitud.com/img/POC%20WCS%20(1).png" alt="Logo de la empresa" class="w-28 h-12 ml-6">
+        </div>
+
+       <div *ngIf="authUser" class="flex gap-5">
+        <div>
+            <ul class="flex gap-5">
+            <li><a [routerLink]="['/']">Home</a></li>
+            <li><a [routerLink]="['/about']">About</a></li>
+            <li><a [routerLink]="['/mission']">Mission</a></li>
+            <li><a [routerLink]="['/contact']">Contact</a></li>
+            <button (click)="handleNavigate()">Go home</button>
+            <a [routerLink] = "['/products']">Products</a>
+            </ul>
+        </div>
+        <div >
+            <p> Welcome {{authUser.fullName}}!</p>
+        </div>
+        <div>
+            <button class="border p-2 bg-black text-white" (click)="handleLogOut()">
+            LogOut 
+        </button></div>
+       </div>
+        <!-- Botones de Registro y Contacto -->
+        <div class="flex items-center space-x-2">
+            <div *ngIf="!authUser">
+                <a [routerLink]="['/login'] " class="px-2 py-2 bg-gradient-to-r from-red-400 to-red-600 text-white font-semibold rounded-lg text-sm">Login</a>
+            <a [routerLink]="['/register']" class="px-2 py-2 bg-gradient-to-r from-red-400 to-red-600 text-white font-semibold rounded-lg text-sm">Registro</a>
+            </div>
+        </div>
+
+        <!-- 1 way data binding -->
+         <!-- <input type="text" [value]="name1" (keyup)="handleKeyUp1()" class="border">
+         <p>{{name1}}</p> -->
+
+         <!-- 2 way data binding -->
+          <!-- <input type="text" [(ngModel)] = "name" (keyup)="handleKeyUp" class="border">
+          <p>{{name}}</p> -->
+
+          <!-- if else in angular -->
+           <!-- @if(user){
+            <p>Hello {{user}}</p>
+           }@else if(user === 'teslim'){
+            <p>Welcome testlim</p>
+           }@else{
+            <p>Hello Guest</p>
+           } -->
+
+           <!-- ngif -->
+            <!-- <div ngif = "user"> hello {{user}}</div> -->
+    </div>
+</header>

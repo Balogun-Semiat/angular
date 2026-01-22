@@ -1,0 +1,72 @@
+<p>signup works!</p>
+
+<div class="p-5 shadow-lg w-full lg:w-1/2 mx-auto bg-white">
+    <h3 class="text-center my-5 text-4xl">Sign Up</h3>
+    <div class="">
+        <input
+        class="w-full p-2 mb-5 border-2 border-blue-600" 
+        type="text" 
+        name="name"
+        placeholder="Enter your full name"
+        [(ngModel)]="signUpObj.fullName" required>
+
+        <input
+        class="w-full p-2 mb-5 border-2 border-blue-600"  
+        type="email" 
+        name="email"
+        placeholder="enter email" 
+        [(ngModel)]="signUpObj.email" required>
+
+
+        <input
+        class="w-full p-2 mb-5 border-2 border-blue-600"  
+        type="password" 
+        name="password" 
+        placeholder="enter password"
+        [(ngModel)]="signUpObj.password"
+        required>
+        
+        <input
+        class="w-full p-2 mb-5 border-2 border-blue-600"  
+        type="password" 
+        name="confirmPassword" 
+        placeholder="confirm password"
+        [(ngModel)]="signUpObj.confirm_password" required>
+    </div>
+
+    <div class="text-center text-sm text-grey-dark mt-4">
+        By signing up, you agree to the
+        <a
+          class="no-underline border-b border-grey-dark text-grey-dark"
+          href="#"
+        >
+          Terms of Service
+        </a>
+        and
+        <a
+          class="no-underline border-b border-grey-dark text-grey-dark"
+          href="#"
+        >
+          Privacy Policy
+        </a>
+      </div>
+    
+      <button
+        type="submit"
+        class="w-full text-center py-3 rounded bg-green text-white hover:bg-green-dark focus:outline-none my-1 bg-black"
+        (click)="handleSubmitForm()"
+      >
+        Create Account
+      </button>
+
+    <div class="text-grey-dark mt-6">
+      Already have an account?
+      <a
+        class="no-underline border-b border-blue text-blue"
+        [routerLink]="['/login']"
+
+      >
+        Log in </a
+      >.
+    </div>
+</div>

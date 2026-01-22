@@ -1,0 +1,42 @@
+
+
+<div class="p-5 shadow-lg w-full lg:w-1/2 mx-auto bg-white">
+    <h3 class="text-center my-5 text-4xl">Log In</h3>
+    <div class="">
+        <input
+        class="w-full p-2 mb-5 border-2 border-blue-600"  
+        type="email" 
+        name="email"
+        placeholder="enter email" 
+        [(ngModel)]="loginObj.email"  required>
+
+
+        <input
+        class="w-full p-2 mb-5 border-2 border-blue-600"  
+        type="password" 
+        name="password" 
+        placeholder="enter password"
+        [(ngModel)]="loginObj.password"
+        required>
+        
+    </div>
+
+      <button
+        type="submit"
+        class="w-full text-center py-3 rounded bg-green text-white hover:bg-green-dark focus:outline-none my-1 bg-black"
+        (click)="handleLogin()"
+      >
+        Log in
+      </button>
+
+    <div class="text-grey-dark mt-6">
+      Already have an account?
+      <a
+        class="no-underline border-b border-blue text-blue"
+        [routerLink]="['/register']"
+
+      >
+        Log in </a
+      >.
+    </div>
+</div>
